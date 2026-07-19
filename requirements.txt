@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+customtkinter
+cellpose==4.1.1
+numpy==2.4.6
+pandas==3.0.3
+Pillow
+scikit-image
+tifffile==2026.3.3
+torch==2.7.1+cu118
+# torch==2.9.1
+opencv-python
