@@ -7,7 +7,7 @@ import traceback
 # ייבוא השלבים
 from step1_detection import process_folder_automation, build_output_folder_from_input
 from step2_manual_correction import run_correction_gui
-from step3_try import process_recalculation_folder  
+from step3_recalculate import process_recalculation_folder  
 from step4_analysis import process_analysis_folder
 from step5_summary import process_cycles_summary
 
