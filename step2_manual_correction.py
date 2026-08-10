@@ -723,9 +723,9 @@ def run_correction_gui():
                 draw.text((10, 14), f"Frame {frame_idx+1}/{len(images)}", fill=(255, 255, 255), font=font_large)
                 draw.text((10, 50), "[D]/[Space]: Next Frame", fill=(0, 255, 255), font=font_large)
                 draw.text((10, 90), "[A]: Previous Frame", fill=(0, 255, 255), font=font_large)
-                draw.text((10, 130), "[E]: Enter edit mode", fill=(0, 255, 255), font=font_large)
-                draw.text((10, 170), "[ESC]: Save & Exit", fill=(0, 255, 255), font=font_large)
-                draw.text((10, 210), "Note: Keyboard should be in English", fill=(255, 255, 0), font=font_small)
+                draw.text((10, 129), "[E]: Enter edit mode", fill=(0, 255, 255), font=font_large)
+                draw.text((10, 172), "[ESC]: Save & Exit", fill=(0, 255, 255), font=font_large)
+                draw.text((10, 212), "Note: Keyboard should be in English", fill=(255, 255, 0), font=font_small)
                 # 6. חיבור סופי: התמונה המוגדלת למעלה, והפאנל החלק למטה
                 final_display = np.vstack([display_resized, cv2.cvtColor(np.array(pil_img), cv2.COLOR_RGB2BGR)])
                 
